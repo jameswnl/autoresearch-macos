@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git:*)",
+      "Bash(uv run:*)",
+      "Bash(grep:*)",
+      "Bash(tail:*)",
+      "Bash(kill:*)",
+      "Edit",
+      "Write",
+      "Read"
+    ]
+  }
+}

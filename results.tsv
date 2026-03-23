@@ -1,3 +1,4 @@
 commit	val_bpb	memory_gb	status	description
 68da722	1.420301	0.0	keep	baseline
 d3142f5	1.795470	0.0	discard	increase depth from 4 to 8 (too slow - only 63 steps)
+0491895	1.696731	0.0	discard	increase depth from 4 to 6 (too slow - only 103 steps)
